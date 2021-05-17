@@ -1,4 +1,4 @@
-[**Home**](https://github.com/iluwatar/java-design-patterns/wiki)
+### [**Home**](https://github.com/iluwatar/java-design-patterns/wiki)
 
 [01. **How to contribute**](https://github.com/iluwatar/java-design-patterns/wiki/01.-How-to-contribute)
 
