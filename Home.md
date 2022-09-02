@@ -6,4 +6,4 @@ This repository is part of Java Design Patterns project, which consists of
 * [Programming principles](https://github.com/webpro/programming-principles)
 * [Snippets](https://github.com/iluwatar/30-seconds-of-java)
 
-Find information about specific topics by navigating the side menu.
+Find information about specific topics by navigating the side menu. If you want to start learning Java, you can try this [platform](https://skillcombo.com/topic/java/).
