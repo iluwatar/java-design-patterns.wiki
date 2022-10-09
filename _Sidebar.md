@@ -35,3 +35,5 @@
 [17. **Recognizing contributors**](https://github.com/iluwatar/java-design-patterns/wiki/17.-Recognizing-contributors)
 
 [18. **Lombok**](https://github.com/iluwatar/java-design-patterns/wiki/18.-Lombok)
+
+[19. **Java 17 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/19.-Java-17-transition)
