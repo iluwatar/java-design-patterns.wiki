@@ -26,8 +26,6 @@
 
 [13. **Roadmap**](https://github.com/iluwatar/java-design-patterns/wiki/13.-Roadmap)
 
-[14. **Statistics**](https://github.com/iluwatar/java-design-patterns/wiki/14.-Statistics)
-
 [15. **Support for multiple languages**](https://github.com/iluwatar/java-design-patterns/wiki/15.-Support-for-multiple-languages)
 
 [16. **Java 11 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/16.-Java-11-Transition)
