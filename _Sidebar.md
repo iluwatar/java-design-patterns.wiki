@@ -33,3 +33,7 @@
 [18. **Lombok**](https://github.com/iluwatar/java-design-patterns/wiki/18.-Lombok)
 
 [19. **Java 17 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/19.-Java-17-transition)
+
+[20. **Java 21 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/20.-Java-21-transition)
+
+[21. **New Pattern Template**](https://github.com/iluwatar/java-design-patterns/wiki/21.-New-Pattern-Template)
