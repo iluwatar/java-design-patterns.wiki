@@ -2,8 +2,6 @@
 
 [01. **How to contribute**](https://github.com/iluwatar/java-design-patterns/wiki/01.-How-to-contribute)
 
-[02. **Pattern template**](https://github.com/iluwatar/java-design-patterns/wiki/02.-Pattern-template)
-
 [03. **Coding conventions**](https://github.com/iluwatar/java-design-patterns/wiki/03.-Coding-conventions)
 
 [04. **Milestones & versioning**](https://github.com/iluwatar/java-design-patterns/wiki/04.-Milestones-&-versioning)
