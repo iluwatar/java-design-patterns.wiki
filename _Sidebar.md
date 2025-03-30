@@ -4,8 +4,6 @@
 
 [03. **Coding conventions**](https://github.com/iluwatar/java-design-patterns/wiki/03.-Coding-conventions)
 
-[04. **Milestones & versioning**](https://github.com/iluwatar/java-design-patterns/wiki/04.-Milestones-&-versioning)
-
 [05. **Collaboration**](https://github.com/iluwatar/java-design-patterns/wiki/05.-Collaboration)
 
 [06. **Working with issues**](https://github.com/iluwatar/java-design-patterns/wiki/06.-Working-with-issues)
