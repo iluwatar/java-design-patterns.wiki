@@ -14,7 +14,7 @@
 
 [09. **Team**](https://github.com/iluwatar/java-design-patterns/wiki/09.-Team)
 
-[10. **Technology selections**](https://github.com/iluwatar/java-design-patterns/wiki/10.-Technology-selections)
+[10. **Technology selections & decisions**](https://github.com/iluwatar/java-design-patterns/wiki/10.-Technology-selections-&-decisions)
 
 [11. **Static analysis**](https://github.com/iluwatar/java-design-patterns/wiki/11.-Static-analysis)
 
