@@ -24,14 +24,8 @@
 
 [15. **Support for multiple languages**](https://github.com/iluwatar/java-design-patterns/wiki/15.-Support-for-multiple-languages)
 
-[16. **Java 11 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/16.-Java-11-Transition)
-
 [17. **Recognizing contributors**](https://github.com/iluwatar/java-design-patterns/wiki/17.-Recognizing-contributors)
 
 [18. **Lombok**](https://github.com/iluwatar/java-design-patterns/wiki/18.-Lombok)
-
-[19. **Java 17 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/19.-Java-17-transition)
-
-[20. **Java 21 Transition**](https://github.com/iluwatar/java-design-patterns/wiki/20.-Java-21-transition)
 
 [21. **New Pattern Template**](https://github.com/iluwatar/java-design-patterns/wiki/21.-New-Pattern-Template)
