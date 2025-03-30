@@ -26,6 +26,4 @@
 
 [17. **Recognizing contributors**](https://github.com/iluwatar/java-design-patterns/wiki/17.-Recognizing-contributors)
 
-[18. **Lombok**](https://github.com/iluwatar/java-design-patterns/wiki/18.-Lombok)
-
 [21. **New Pattern Template**](https://github.com/iluwatar/java-design-patterns/wiki/21.-New-Pattern-Template)
